@@ -1,0 +1,143 @@
+{
+  "integrity": "PASS",
+  "errors": [],
+  "systems": [
+    {
+      "name": "Sonar",
+      "rows": 500,
+      "expected": 500,
+      "solved": 396,
+      "solved_by_group": {
+        "astropy/astropy": 12,
+        "django/django": 191,
+        "matplotlib/matplotlib": 27,
+        "mwaskom/seaborn": 1,
+        "pallets/flask": 1,
+        "psf/requests": 5,
+        "pydata/xarray": 19,
+        "pylint-dev/pylint": 4,
+        "pytest-dev/pytest": 18,
+        "scikit-learn/scikit-learn": 30,
+        "sphinx-doc/sphinx": 30,
+        "sympy/sympy": 58
+      },
+      "rates": {
+        "micro": 0.792,
+        "macro": 0.7412556932661422,
+        "thresholded_macro": 0.7522298132437452
+      }
+    },
+    {
+      "name": "OpenHands",
+      "rows": 500,
+      "expected": 500,
+      "solved": 388,
+      "solved_by_group": {
+        "astropy/astropy": 12,
+        "django/django": 185,
+        "matplotlib/matplotlib": 26,
+        "mwaskom/seaborn": 1,
+        "pallets/flask": 1,
+        "psf/requests": 6,
+        "pydata/xarray": 18,
+        "pylint-dev/pylint": 5,
+        "pytest-dev/pytest": 17,
+        "scikit-learn/scikit-learn": 30,
+        "sphinx-doc/sphinx": 30,
+        "sympy/sympy": 57
+      },
+      "rates": {
+        "micro": 0.776,
+        "macro": 0.7461052558982125,
+        "thresholded_macro": 0.7448070078642834
+      }
+    }
+  ],
+  "group_sizes": {
+    "astropy/astropy": 22,
+    "django/django": 231,
+    "matplotlib/matplotlib": 34,
+    "mwaskom/seaborn": 2,
+    "pallets/flask": 1,
+    "psf/requests": 8,
+    "pydata/xarray": 22,
+    "pylint-dev/pylint": 10,
+    "pytest-dev/pytest": 19,
+    "scikit-learn/scikit-learn": 32,
+    "sphinx-doc/sphinx": 44,
+    "sympy/sympy": 75
+  },
+  "min_group_n": 1,
+  "group_min": 10,
+  "small_groups": [
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "psf/requests"
+  ],
+  "paired": {
+    "both_solved": 374,
+    "neither": 90,
+    "decisive_n": 36,
+    "only_first": [
+      "astropy__astropy-14539",
+      "django__django-11265",
+      "django__django-11490",
+      "django__django-11885",
+      "django__django-12273",
+      "django__django-12663",
+      "django__django-13344",
+      "django__django-13925",
+      "django__django-14053",
+      "django__django-15503",
+      "django__django-15554",
+      "django__django-15916",
+      "django__django-15973",
+      "matplotlib__matplotlib-24870",
+      "psf__requests-1142",
+      "pydata__xarray-4687",
+      "pytest-dev__pytest-7205",
+      "sphinx-doc__sphinx-7440",
+      "sympy__sympy-15017",
+      "sympy__sympy-17630",
+      "sympy__sympy-18211",
+      "sympy__sympy-20916"
+    ],
+    "only_second": [
+      "astropy__astropy-14369",
+      "django__django-10973",
+      "django__django-11206",
+      "django__django-14140",
+      "django__django-15022",
+      "django__django-15695",
+      "django__django-15732",
+      "psf__requests-1921",
+      "psf__requests-2317",
+      "pylint-dev__pylint-4970",
+      "sphinx-doc__sphinx-10673",
+      "sympy__sympy-14248",
+      "sympy__sympy-15599",
+      "sympy__sympy-19495"
+    ],
+    "mcnemar_exact_two_sided": 0.2429849540349096
+  },
+  "aggregation": {
+    "label": "AGGREGATION_SENSITIVITY",
+    "winners": {
+      "micro": "Sonar",
+      "macro": "OpenHands",
+      "thresholded_macro": "Sonar"
+    },
+    "flips": [
+      [
+        "micro",
+        "macro"
+      ],
+      [
+        "macro",
+        "thresholded_macro"
+      ]
+    ]
+  },
+  "input_sha256": "883f6d96f8afbad19092cf94c6dabaa422355b3355d810b9cd262171df989ec8",
+  "report_sha256": "beefaceb5fff0ec3c892aaa3c9303570fb0bd7f12ff9b0c4b761610270fc2c80"
+}

@@ -1,0 +1,151 @@
+{
+  "integrity": "PASS",
+  "errors": [],
+  "systems": [
+    {
+      "name": "gemma-4-31b",
+      "rows": 588,
+      "expected": 588,
+      "solved": 507,
+      "solved_by_group": {
+        "business": 38,
+        "law": 30,
+        "psychology": 37,
+        "biology": 31,
+        "chemistry": 52,
+        "history": 14,
+        "other": 35,
+        "health": 28,
+        "economics": 40,
+        "math": 65,
+        "physics": 61,
+        "computer science": 14,
+        "philosophy": 22,
+        "engineering": 40
+      },
+      "rates": {
+        "micro": 0.8622448979591837,
+        "macro": 0.846246599091435,
+        "thresholded_macro": 0.846246599091435
+      }
+    },
+    {
+      "name": "qwen-3.8-27b",
+      "rows": 588,
+      "expected": 588,
+      "solved": 502,
+      "solved_by_group": {
+        "business": 40,
+        "law": 28,
+        "psychology": 35,
+        "biology": 32,
+        "chemistry": 49,
+        "history": 15,
+        "other": 31,
+        "health": 31,
+        "economics": 40,
+        "math": 64,
+        "physics": 61,
+        "computer science": 14,
+        "philosophy": 22,
+        "engineering": 40
+      },
+      "rates": {
+        "micro": 0.8537414965986394,
+        "macro": 0.8440482521706681,
+        "thresholded_macro": 0.8440482521706681
+      }
+    }
+  ],
+  "group_sizes": {
+    "business": 40,
+    "law": 48,
+    "psychology": 40,
+    "biology": 36,
+    "chemistry": 56,
+    "history": 19,
+    "other": 46,
+    "health": 35,
+    "economics": 42,
+    "math": 68,
+    "physics": 65,
+    "computer science": 20,
+    "philosophy": 25,
+    "engineering": 48
+  },
+  "min_group_n": 19,
+  "group_min": 10,
+  "small_groups": [],
+  "paired": {
+    "both_solved": 479,
+    "neither": 58,
+    "decisive_n": 51,
+    "only_first": [
+      "117",
+      "124",
+      "129",
+      "138",
+      "145",
+      "147",
+      "154",
+      "169",
+      "189",
+      "219",
+      "243",
+      "256",
+      "288",
+      "309",
+      "311",
+      "321",
+      "340",
+      "346",
+      "347",
+      "468",
+      "481",
+      "578",
+      "591",
+      "592",
+      "611",
+      "620",
+      "628",
+      "629"
+    ],
+    "only_second": [
+      "144",
+      "150",
+      "151",
+      "153",
+      "156",
+      "213",
+      "221",
+      "303",
+      "322",
+      "332",
+      "367",
+      "386",
+      "387",
+      "496",
+      "575",
+      "585",
+      "603",
+      "625",
+      "638",
+      "644",
+      "651",
+      "90",
+      "94"
+    ],
+    "mcnemar_exact_two_sided": 0.5758493477318467
+  },
+  "aggregation": {
+    "label": "NO_REVERSAL",
+    "winners": {
+      "micro": "gemma-4-31b",
+      "macro": "gemma-4-31b",
+      "thresholded_macro": "gemma-4-31b"
+    },
+    "flips": []
+  },
+  "input_sha256": "8094b794ca9dc3fbb9c034111d187736784015df4549d42d32538e381af078d6",
+  "report_sha256": "a4fccf68f5351e82379549c8488d3467162faf879739ebbfdb324be24491e1a9"
+}

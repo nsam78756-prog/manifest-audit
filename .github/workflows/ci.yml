@@ -1,0 +1,27 @@
+name: Manifest-Audit CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Verify frozen audit.py SHA-256
+        run: sha256sum -c examples/mmlu_prox_lite/CORE.sha256
+      - name: Run zero-dependency test suite (python -S)
+        run: python -S -m unittest discover -s tests -v
+      - name: Run Day-1 SWE-bench Verified 3-control demo (offline)
+        run: python -S -m manifest_audit demo
+      - name: Run Day-2 MMLU-ProX-Lite portability audit (offline)
+        run: python -S examples/mmlu_prox_lite/run.py

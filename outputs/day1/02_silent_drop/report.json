@@ -1,0 +1,90 @@
+{
+  "integrity": "INTEGRITY_FAIL",
+  "errors": [
+    {
+      "code": "SILENT_SAMPLE_DROP",
+      "system": "Sonar",
+      "sample_ids": [
+        "astropy__astropy-13033",
+        "astropy__astropy-13236",
+        "astropy__astropy-13398",
+        "astropy__astropy-13977",
+        "astropy__astropy-14182",
+        "astropy__astropy-14598",
+        "astropy__astropy-7606",
+        "astropy__astropy-8707",
+        "astropy__astropy-8872",
+        "django__django-10097",
+        "django__django-10554",
+        "django__django-10999",
+        "django__django-11087"
+      ],
+      "count": 13
+    },
+    {
+      "code": "SUMMARY_MISMATCH",
+      "system": "Sonar",
+      "method": "micro",
+      "expected_denominator": 500,
+      "declared_denominator": 487,
+      "expected_value": null,
+      "declared_value": 0.813141683778234,
+      "comparison": "invalid rows, value not certified"
+    }
+  ],
+  "systems": [
+    {
+      "name": "Sonar",
+      "rows": 487,
+      "expected": 500
+    },
+    {
+      "name": "OpenHands",
+      "rows": 500,
+      "expected": 500,
+      "solved": 388,
+      "solved_by_group": {
+        "astropy/astropy": 12,
+        "django/django": 185,
+        "matplotlib/matplotlib": 26,
+        "mwaskom/seaborn": 1,
+        "pallets/flask": 1,
+        "psf/requests": 6,
+        "pydata/xarray": 18,
+        "pylint-dev/pylint": 5,
+        "pytest-dev/pytest": 17,
+        "scikit-learn/scikit-learn": 30,
+        "sphinx-doc/sphinx": 30,
+        "sympy/sympy": 57
+      },
+      "rates": {
+        "micro": 0.776,
+        "macro": 0.7461052558982125,
+        "thresholded_macro": 0.7448070078642834
+      }
+    }
+  ],
+  "group_sizes": {
+    "astropy/astropy": 22,
+    "django/django": 231,
+    "matplotlib/matplotlib": 34,
+    "mwaskom/seaborn": 2,
+    "pallets/flask": 1,
+    "psf/requests": 8,
+    "pydata/xarray": 22,
+    "pylint-dev/pylint": 10,
+    "pytest-dev/pytest": 19,
+    "scikit-learn/scikit-learn": 32,
+    "sphinx-doc/sphinx": 44,
+    "sympy/sympy": 75
+  },
+  "min_group_n": 1,
+  "group_min": 10,
+  "small_groups": [
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "psf/requests"
+  ],
+  "input_sha256": "bc608a7ae033b4fa7fd07bed6ea4a20a80a63518b99d368fb2dcc0f0378bddfc",
+  "report_sha256": "d37b5c6c0581bb8659a761cc4f200970089653b99cdde55e688c698283b608b2"
+}
